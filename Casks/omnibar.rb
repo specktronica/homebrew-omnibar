@@ -1,6 +1,6 @@
 cask "omnibar" do
-  version "1.7.3"
-  sha256 "04d8ca94811072bbe3a635247bdd6f44bb58044d53a5500d9cf931fdb081b992"
+  version "1.8.0"
+  sha256 "9b86c1e0e24d3a2842ce43f58ce1b9cec90a49fca46ebc9d4535421224a19508"
 
   url "https://github.com/specktronica/omnibar/releases/download/v#{version}/Omnibar-#{version}.zip"
   name "Omnibar"
